@@ -1,0 +1,734 @@
+[
+ {
+  "guid": "smarten-up-2026-11-24-morning",
+  "title": "Tue 24 Nov - Morning",
+  "description": "In this episode: news_gulf, news_west, news_asia, funfact, ai_biz.",
+  "file": "audio/2026-11-24-morning.mp3",
+  "bytes": 5971279,
+  "duration_s": 746.324104,
+  "pub_iso": "2026-11-24T06:30:00+04:00",
+  "sort_key": "2026-11-24-0",
+  "chapters": [
+   {
+    "key": "intro",
+    "speaker": "host",
+    "start_s": 0.0
+   },
+   {
+    "key": "news_gulf",
+    "speaker": "Gulf correspondent",
+    "start_s": 35.8
+   },
+   {
+    "key": "handoff-news_west",
+    "speaker": "host",
+    "start_s": 167.0
+   },
+   {
+    "key": "news_west",
+    "speaker": "US and Europe correspondent",
+    "start_s": 176.2
+   },
+   {
+    "key": "handoff-news_asia",
+    "speaker": "host",
+    "start_s": 289.7
+   },
+   {
+    "key": "news_asia",
+    "speaker": "Asia and emerging markets correspondent",
+    "start_s": 297.0
+   },
+   {
+    "key": "handoff-funfact",
+    "speaker": "host",
+    "start_s": 400.0
+   },
+   {
+    "key": "funfact",
+    "speaker": "Fun fact",
+    "start_s": 407.9
+   },
+   {
+    "key": "handoff-ai_biz",
+    "speaker": "host",
+    "start_s": 466.6
+   },
+   {
+    "key": "ai_biz",
+    "speaker": "AI in business",
+    "start_s": 476.2
+   },
+   {
+    "key": "signoff",
+    "speaker": "host",
+    "start_s": 733.5
+   }
+  ],
+  "words": 1956
+ },
+ {
+  "guid": "smarten-up-2026-11-24-evening",
+  "title": "Tue 24 Nov - Evening",
+  "description": "In this episode: markets, history, career.",
+  "file": "audio/2026-11-24-evening.mp3",
+  "bytes": 6914822,
+  "duration_s": 864.268073,
+  "pub_iso": "2026-11-24T17:30:00+04:00",
+  "sort_key": "2026-11-24-1",
+  "chapters": [
+   {
+    "key": "intro",
+    "speaker": "host",
+    "start_s": 0.0
+   },
+   {
+    "key": "markets",
+    "speaker": "Markets reporter",
+    "start_s": 21.1
+   },
+   {
+    "key": "handoff-history",
+    "speaker": "host",
+    "start_s": 209.4
+   },
+   {
+    "key": "history",
+    "speaker": "History reporter",
+    "start_s": 218.1
+   },
+   {
+    "key": "handoff-career",
+    "speaker": "host",
+    "start_s": 473.9
+   },
+   {
+    "key": "career",
+    "speaker": "Career coach",
+    "start_s": 481.9
+   },
+   {
+    "key": "signoff",
+    "speaker": "host",
+    "start_s": 850.0
+   }
+  ],
+  "words": 2354
+ },
+ {
+  "guid": "smarten-up-2026-11-25-morning",
+  "title": "Wed 25 Nov - Morning",
+  "description": "In this episode: news_gulf, news_west, news_asia, ai_tech.",
+  "file": "audio/2026-11-25-morning.mp3",
+  "bytes": 6948468,
+  "duration_s": 868.4761,
+  "pub_iso": "2026-11-25T06:30:00+04:00",
+  "sort_key": "2026-11-25-0",
+  "chapters": [
+   {
+    "key": "intro",
+    "speaker": "host",
+    "start_s": 0.0
+   },
+   {
+    "key": "news_gulf",
+    "speaker": "Gulf correspondent",
+    "start_s": 39.7
+   },
+   {
+    "key": "handoff-news_west",
+    "speaker": "host",
+    "start_s": 190.8
+   },
+   {
+    "key": "news_west",
+    "speaker": "US and Europe correspondent",
+    "start_s": 197.1
+   },
+   {
+    "key": "handoff-news_asia",
+    "speaker": "host",
+    "start_s": 306.7
+   },
+   {
+    "key": "news_asia",
+    "speaker": "Asia and emerging markets correspondent",
+    "start_s": 313.8
+   },
+   {
+    "key": "handoff-ai_tech",
+    "speaker": "host",
+    "start_s": 460.3
+   },
+   {
+    "key": "ai_tech",
+    "speaker": "AI under the hood",
+    "start_s": 468.7
+   },
+   {
+    "key": "signoff",
+    "speaker": "host",
+    "start_s": 851.9
+   }
+  ],
+  "words": 2377
+ },
+ {
+  "guid": "smarten-up-2026-11-25-evening",
+  "title": "Wed 25 Nov - Evening",
+  "description": "In this episode: markets, history, career.",
+  "file": "audio/2026-11-25-evening.mp3",
+  "bytes": 6761849,
+  "duration_s": 845.164059,
+  "pub_iso": "2026-11-25T17:30:00+04:00",
+  "sort_key": "2026-11-25-1",
+  "chapters": [
+   {
+    "key": "intro",
+    "speaker": "host",
+    "start_s": 0.0
+   },
+   {
+    "key": "markets",
+    "speaker": "Markets reporter",
+    "start_s": 19.7
+   },
+   {
+    "key": "handoff-history",
+    "speaker": "host",
+    "start_s": 248.0
+   },
+   {
+    "key": "history",
+    "speaker": "History reporter",
+    "start_s": 257.1
+   },
+   {
+    "key": "handoff-career",
+    "speaker": "host",
+    "start_s": 508.4
+   },
+   {
+    "key": "career",
+    "speaker": "Career coach",
+    "start_s": 514.7
+   },
+   {
+    "key": "signoff",
+    "speaker": "host",
+    "start_s": 831.3
+   }
+  ],
+  "words": 2436
+ },
+ {
+  "guid": "smarten-up-2026-11-26-morning",
+  "title": "Thu 26 Nov - Morning",
+  "description": "In this episode: news_gulf, news_west, news_asia, funfact, ai_biz.",
+  "file": "audio/2026-11-26-morning.mp3",
+  "bytes": 5775675,
+  "duration_s": 721.892086,
+  "pub_iso": "2026-11-26T06:30:00+04:00",
+  "sort_key": "2026-11-26-0",
+  "chapters": [
+   {
+    "key": "intro",
+    "speaker": "host",
+    "start_s": 0.0
+   },
+   {
+    "key": "news_gulf",
+    "speaker": "Gulf correspondent",
+    "start_s": 30.4
+   },
+   {
+    "key": "handoff-news_west",
+    "speaker": "host",
+    "start_s": 171.3
+   },
+   {
+    "key": "news_west",
+    "speaker": "US and Europe correspondent",
+    "start_s": 179.3
+   },
+   {
+    "key": "handoff-news_asia",
+    "speaker": "host",
+    "start_s": 287.3
+   },
+   {
+    "key": "news_asia",
+    "speaker": "Asia and emerging markets correspondent",
+    "start_s": 294.5
+   },
+   {
+    "key": "handoff-funfact",
+    "speaker": "host",
+    "start_s": 414.5
+   },
+   {
+    "key": "funfact",
+    "speaker": "Fun fact",
+    "start_s": 421.0
+   },
+   {
+    "key": "handoff-ai_biz",
+    "speaker": "host",
+    "start_s": 476.2
+   },
+   {
+    "key": "ai_biz",
+    "speaker": "AI in business",
+    "start_s": 484.7
+   },
+   {
+    "key": "signoff",
+    "speaker": "host",
+    "start_s": 709.9
+   }
+  ],
+  "words": 1858
+ },
+ {
+  "guid": "smarten-up-2026-11-26-evening",
+  "title": "Thu 26 Nov - Evening",
+  "description": "In this episode: markets, history, career.",
+  "file": "audio/2026-11-26-evening.mp3",
+  "bytes": 6254238,
+  "duration_s": 781.708073,
+  "pub_iso": "2026-11-26T17:30:00+04:00",
+  "sort_key": "2026-11-26-1",
+  "chapters": [
+   {
+    "key": "intro",
+    "speaker": "host",
+    "start_s": 0.0
+   },
+   {
+    "key": "markets",
+    "speaker": "Markets reporter",
+    "start_s": 27.8
+   },
+   {
+    "key": "handoff-history",
+    "speaker": "host",
+    "start_s": 245.4
+   },
+   {
+    "key": "history",
+    "speaker": "History reporter",
+    "start_s": 254.1
+   },
+   {
+    "key": "handoff-career",
+    "speaker": "host",
+    "start_s": 509.5
+   },
+   {
+    "key": "career",
+    "speaker": "Career coach",
+    "start_s": 515.7
+   },
+   {
+    "key": "signoff",
+    "speaker": "host",
+    "start_s": 766.9
+   }
+  ],
+  "words": 2220
+ },
+ {
+  "guid": "smarten-up-2026-11-30-morning",
+  "title": "Mon 30 Nov - Morning",
+  "description": "In this episode: news_gulf, news_west, news_asia, ai_tech.",
+  "file": "audio/2026-11-30-morning.mp3",
+  "bytes": 5968563,
+  "duration_s": 746.004127,
+  "pub_iso": "2026-11-30T06:30:00+04:00",
+  "sort_key": "2026-11-30-0",
+  "chapters": [
+   {
+    "key": "intro",
+    "speaker": "host",
+    "start_s": 0.0
+   },
+   {
+    "key": "news_gulf",
+    "speaker": "Gulf correspondent",
+    "start_s": 21.4
+   },
+   {
+    "key": "handoff-news_west",
+    "speaker": "host",
+    "start_s": 149.4
+   },
+   {
+    "key": "news_west",
+    "speaker": "US and Europe correspondent",
+    "start_s": 156.1
+   },
+   {
+    "key": "handoff-news_asia",
+    "speaker": "host",
+    "start_s": 222.2
+   },
+   {
+    "key": "news_asia",
+    "speaker": "Asia and emerging markets correspondent",
+    "start_s": 230.3
+   },
+   {
+    "key": "handoff-ai_tech",
+    "speaker": "host",
+    "start_s": 387.3
+   },
+   {
+    "key": "ai_tech",
+    "speaker": "AI under the hood",
+    "start_s": 394.3
+   },
+   {
+    "key": "signoff",
+    "speaker": "host",
+    "start_s": 734.0
+   }
+  ],
+  "words": 2020
+ },
+ {
+  "guid": "smarten-up-2026-11-30-evening",
+  "title": "Mon 30 Nov - Evening",
+  "description": "In this episode: markets, history, career.",
+  "file": "audio/2026-11-30-evening.mp3",
+  "bytes": 6145568,
+  "duration_s": 768.124036,
+  "pub_iso": "2026-11-30T17:30:00+04:00",
+  "sort_key": "2026-11-30-1",
+  "chapters": [
+   {
+    "key": "intro",
+    "speaker": "host",
+    "start_s": 0.0
+   },
+   {
+    "key": "markets",
+    "speaker": "Markets reporter",
+    "start_s": 19.7
+   },
+   {
+    "key": "handoff-history",
+    "speaker": "host",
+    "start_s": 162.7
+   },
+   {
+    "key": "history",
+    "speaker": "History reporter",
+    "start_s": 171.1
+   },
+   {
+    "key": "handoff-career",
+    "speaker": "host",
+    "start_s": 336.6
+   },
+   {
+    "key": "career",
+    "speaker": "Career coach",
+    "start_s": 341.3
+   },
+   {
+    "key": "signoff",
+    "speaker": "host",
+    "start_s": 754.4
+   }
+  ],
+  "words": 2252
+ },
+ {
+  "guid": "smarten-up-2026-12-01-morning",
+  "title": "Tue 1 Dec - Morning",
+  "description": "In this episode: news_gulf, news_west, news_asia, funfact, ai_biz.",
+  "file": "audio/2026-12-01-morning.mp3",
+  "bytes": 5179037,
+  "duration_s": 647.300113,
+  "pub_iso": "2026-12-01T06:30:00+04:00",
+  "sort_key": "2026-12-01-0",
+  "chapters": [
+   {
+    "key": "intro",
+    "speaker": "host",
+    "start_s": 0.0
+   },
+   {
+    "key": "news_gulf",
+    "speaker": "Gulf correspondent",
+    "start_s": 33.0
+   },
+   {
+    "key": "handoff-news_west",
+    "speaker": "host",
+    "start_s": 152.3
+   },
+   {
+    "key": "news_west",
+    "speaker": "US and Europe correspondent",
+    "start_s": 159.6
+   },
+   {
+    "key": "handoff-news_asia",
+    "speaker": "host",
+    "start_s": 265.3
+   },
+   {
+    "key": "news_asia",
+    "speaker": "Asia and emerging markets correspondent",
+    "start_s": 271.6
+   },
+   {
+    "key": "handoff-funfact",
+    "speaker": "host",
+    "start_s": 392.5
+   },
+   {
+    "key": "funfact",
+    "speaker": "Fun fact",
+    "start_s": 399.9
+   },
+   {
+    "key": "handoff-ai_biz",
+    "speaker": "host",
+    "start_s": 446.2
+   },
+   {
+    "key": "ai_biz",
+    "speaker": "AI in business",
+    "start_s": 453.2
+   },
+   {
+    "key": "signoff",
+    "speaker": "host",
+    "start_s": 632.9
+   }
+  ],
+  "words": 1731
+ },
+ {
+  "guid": "smarten-up-2026-12-01-evening",
+  "title": "Tue 1 Dec - Evening",
+  "description": "In this episode: markets, history, career.",
+  "file": "audio/2026-12-01-evening.mp3",
+  "bytes": 6236056,
+  "duration_s": 779.42805,
+  "pub_iso": "2026-12-01T17:30:00+04:00",
+  "sort_key": "2026-12-01-1",
+  "chapters": [
+   {
+    "key": "intro",
+    "speaker": "host",
+    "start_s": 0.0
+   },
+   {
+    "key": "markets",
+    "speaker": "Markets reporter",
+    "start_s": 21.9
+   },
+   {
+    "key": "handoff-history",
+    "speaker": "host",
+    "start_s": 187.2
+   },
+   {
+    "key": "history",
+    "speaker": "History reporter",
+    "start_s": 195.5
+   },
+   {
+    "key": "handoff-career",
+    "speaker": "host",
+    "start_s": 399.8
+   },
+   {
+    "key": "career",
+    "speaker": "Career coach",
+    "start_s": 407.1
+   },
+   {
+    "key": "signoff",
+    "speaker": "host",
+    "start_s": 767.3
+   }
+  ],
+  "words": 2216
+ },
+ {
+  "guid": "smarten-up-2026-12-02-evening",
+  "title": "Wed 2 Dec - Evening",
+  "description": "In this episode: markets, history, career.",
+  "file": "audio/2026-12-02-evening.mp3",
+  "bytes": 6535523,
+  "duration_s": 816.86805,
+  "pub_iso": "2026-12-02T17:30:00+04:00",
+  "sort_key": "2026-12-02-1",
+  "chapters": [
+   {
+    "key": "intro",
+    "speaker": "host",
+    "start_s": 0.0
+   },
+   {
+    "key": "markets",
+    "speaker": "Markets reporter",
+    "start_s": 21.5
+   },
+   {
+    "key": "handoff-history",
+    "speaker": "host",
+    "start_s": 195.1
+   },
+   {
+    "key": "history",
+    "speaker": "History reporter",
+    "start_s": 202.4
+   },
+   {
+    "key": "handoff-career",
+    "speaker": "host",
+    "start_s": 450.2
+   },
+   {
+    "key": "career",
+    "speaker": "Career coach",
+    "start_s": 455.6
+   },
+   {
+    "key": "signoff",
+    "speaker": "host",
+    "start_s": 802.6
+   }
+  ],
+  "words": 2261
+ },
+ {
+  "guid": "smarten-up-2026-12-03-evening",
+  "title": "Thu 3 Dec - Evening",
+  "description": "In this episode: markets, history, career.",
+  "file": "audio/2026-12-03-evening.mp3",
+  "bytes": 6620160,
+  "duration_s": 827.452063,
+  "pub_iso": "2026-12-03T17:30:00+04:00",
+  "sort_key": "2026-12-03-1",
+  "chapters": [
+   {
+    "key": "intro",
+    "speaker": "host",
+    "start_s": 0.0
+   },
+   {
+    "key": "markets",
+    "speaker": "Markets reporter",
+    "start_s": 19.9
+   },
+   {
+    "key": "handoff-history",
+    "speaker": "host",
+    "start_s": 266.5
+   },
+   {
+    "key": "history",
+    "speaker": "History reporter",
+    "start_s": 275.8
+   },
+   {
+    "key": "handoff-career",
+    "speaker": "host",
+    "start_s": 505.1
+   },
+   {
+    "key": "career",
+    "speaker": "Career coach",
+    "start_s": 512.2
+   },
+   {
+    "key": "signoff",
+    "speaker": "host",
+    "start_s": 813.1
+   }
+  ],
+  "words": 2372
+ },
+ {
+  "guid": "smarten-up-2026-12-07-morning",
+  "title": "Mon 7 Dec - Morning",
+  "description": "In this episode: news_west, news_asia, ai_tech. The news from the Gulf, the wider Middle East and North Africa segment is missing today because its sources could not be checked. It will be back at the next episode. Heads up: today's plan included Houthi strikes on Riyadh, but it did not make it into this episode.",
+  "file": "audio/2026-12-07-morning.mp3",
+  "bytes": 5474743,
+  "duration_s": 684.268095,
+  "pub_iso": "2026-12-07T06:30:00+04:00",
+  "sort_key": "2026-12-07-0",
+  "chapters": [
+   {
+    "key": "intro",
+    "speaker": "host",
+    "start_s": 0.0
+   },
+   {
+    "key": "news_west",
+    "speaker": "US and Europe correspondent",
+    "start_s": 24.3
+   },
+   {
+    "key": "handoff-news_asia",
+    "speaker": "host",
+    "start_s": 148.9
+   },
+   {
+    "key": "news_asia",
+    "speaker": "Asia and emerging markets correspondent",
+    "start_s": 152.5
+   },
+   {
+    "key": "handoff-ai_tech",
+    "speaker": "host",
+    "start_s": 282.8
+   },
+   {
+    "key": "ai_tech",
+    "speaker": "AI under the hood",
+    "start_s": 286.1
+   },
+   {
+    "key": "signoff",
+    "speaker": "host",
+    "start_s": 674.5
+   }
+  ],
+  "words": 1825
+ },
+ {
+  "guid": "smarten-up-2026-12-07-evening",
+  "title": "Mon 7 Dec - Evening",
+  "description": "In this episode: history. The markets and valuation segment is missing today because the reporter could not finish it. It will be back at the next episode. The the craft of leadership: running teams, self-awareness, emotional intelligence and how organisations change segment is missing today because the reporter could not finish it. It will be back at the next episode. Heads up: the independent fact-check did not run for this episode, so treat details with extra care.",
+  "file": "audio/2026-12-07-evening.mp3",
+  "bytes": 1430570,
+  "duration_s": 178.740023,
+  "pub_iso": "2026-12-07T17:30:00+04:00",
+  "sort_key": "2026-12-07-1",
+  "chapters": [
+   {
+    "key": "intro",
+    "speaker": "host",
+    "start_s": 0.0
+   },
+   {
+    "key": "history",
+    "speaker": "History reporter",
+    "start_s": 31.5
+   },
+   {
+    "key": "signoff",
+    "speaker": "host",
+    "start_s": 175.3
+   }
+  ],
+  "words": 459
+ }
+]
